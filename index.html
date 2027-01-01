@@ -1,0 +1,1228 @@
+<!DOCTYPE html>
+<html lang="uz" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; base-uri 'none'; form-action 'none'" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mahmudjon Cyber | Maxmudjon Makkamboyev — Cybersecurity Researcher</title>
+
+  <!-- Google Fonts: Space Grotesk & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Lucide icons (ISC license), only the ones used here -->
+  <script>
+    window.lucide = { createIcons() {
+      const icons = {"check-circle-2":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"m9 12 2 2 4-4\"/>","menu":"<line x1=\"4\" x2=\"20\" y1=\"12\" y2=\"12\"/><line x1=\"4\" x2=\"20\" y1=\"6\" y2=\"6\"/><line x1=\"4\" x2=\"20\" y1=\"18\" y2=\"18\"/>","trophy":"<path d=\"M6 9H4.5a2.5 2.5 0 0 1 0-5H6\"/><path d=\"M18 9h1.5a2.5 2.5 0 0 0 0-5H18\"/><path d=\"M4 22h16\"/><path d=\"M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22\"/><path d=\"M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22\"/><path d=\"M18 2H6v7a6 6 0 0 0 12 0V2Z\"/>","flame":"<path d=\"M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z\"/>","target":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><circle cx=\"12\" cy=\"12\" r=\"6\"/><circle cx=\"12\" cy=\"12\" r=\"2\"/>","shield":"<path d=\"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z\"/>","terminal":"<polyline points=\"4 17 10 11 4 5\"/><line x1=\"12\" x2=\"20\" y1=\"19\" y2=\"19\"/>","send":"<path d=\"M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z\"/><path d=\"m21.854 2.147-10.94 10.939\"/>","compass":"<path d=\"m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z\"/><circle cx=\"12\" cy=\"12\" r=\"10\"/>","search":"<circle cx=\"11\" cy=\"11\" r=\"8\"/><path d=\"m21 21-4.3-4.3\"/>","bot":"<path d=\"M12 8V4H8\"/><rect width=\"16\" height=\"12\" x=\"4\" y=\"8\" rx=\"2\"/><path d=\"M2 14h2\"/><path d=\"M20 14h2\"/><path d=\"M15 13v2\"/><path d=\"M9 13v2\"/>","globe":"<circle cx=\"12\" cy=\"12\" r=\"10\"/><path d=\"M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20\"/><path d=\"M2 12h20\"/>","shield-check":"<path d=\"M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z\"/><path d=\"m9 12 2 2 4-4\"/>","copy":"<rect width=\"14\" height=\"14\" x=\"8\" y=\"8\" rx=\"2\" ry=\"2\"/><path d=\"M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2\"/>"};
+      document.querySelectorAll("i[data-lucide]").forEach((el) => {
+        const body = icons[el.getAttribute("data-lucide")];
+        if (!body) return;
+        el.outerHTML = '<svg class="' + el.getAttribute("class") + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + body + '</svg>';
+      });
+    } };
+  </script>
+
+  <style>
+    :root {
+      --bg: #05070d;
+      --surface: #0b101d;
+      --surface-2: #11182c;
+      --cyan: #00f0ff;
+      --pink: #ff0055;
+      --mint: #00ff9d;
+    }
+
+    html { scroll-padding-top: 4.5rem; }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto !important; }
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+      .reveal { opacity: 1; transform: none; }
+    }
+
+    body {
+      background-color: var(--bg);
+      color: #ecf2ff;
+      overflow-x: hidden;
+    }
+
+    /* Animated Scroll Progress Bar */
+    #scroll-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      width: 0%;
+      z-index: 100;
+      background: linear-gradient(90deg, var(--cyan), var(--pink), var(--mint));
+      box-shadow: 0 0 12px rgba(0, 240, 255, 0.7);
+      transition: width 0.08s linear;
+    }
+
+    /* Cyber Grid & Canvas Background */
+    .cyber-grid {
+      position: fixed;
+      inset: 0;
+      z-index: -3;
+      background-image:
+        linear-gradient(to right, rgba(0, 240, 255, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(0, 240, 255, 0.04) 1px, transparent 1px);
+      background-size: 40px 40px;
+      mask-image: radial-gradient(ellipse 85% 65% at 50% 15%, #000 55%, transparent 100%);
+      -webkit-mask-image: radial-gradient(ellipse 85% 65% at 50% 15%, #000 55%, transparent 100%);
+    }
+
+    #cyber-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: -2;
+      pointer-events: none;
+    }
+
+    /* Ambient Glow Orbs */
+    .glow-orb {
+      position: fixed;
+      border-radius: 9999px;
+      filter: blur(130px);
+      z-index: -1;
+      pointer-events: none;
+      opacity: 0.16;
+    }
+
+    /* Glassmorphic Cyberpunk Cards */
+    .cyber-card {
+      background: rgba(11, 16, 29, 0.84);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(0, 240, 255, 0.18);
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+    .cyber-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(0, 240, 255, 0.55);
+      box-shadow: 0 0 28px rgba(0, 240, 255, 0.14);
+    }
+
+    /* Glowing Button */
+    .btn-cyber {
+      background: linear-gradient(90deg, rgba(0, 240, 255, 0.24), rgba(255, 0, 85, 0.18));
+      border: 1px solid var(--cyan);
+      box-shadow: 0 0 20px rgba(0, 240, 255, 0.22);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+    .btn-cyber:hover {
+      transform: translateY(-2px);
+      border-color: var(--mint);
+      box-shadow: 0 0 30px rgba(0, 255, 157, 0.3);
+    }
+
+    /* Glitch Title */
+    .glitch {
+      position: relative;
+      display: inline-block;
+      isolation: isolate;
+    }
+    .glitch::before,
+    .glitch::after {
+      content: attr(data-text);
+      position: absolute;
+      inset: 0;
+      opacity: 0.65;
+      pointer-events: none;
+    }
+    .glitch::before {
+      color: var(--cyan);
+      z-index: -1;
+      animation: glitch-c 4.5s infinite linear alternate-reverse;
+    }
+    .glitch::after {
+      color: var(--pink);
+      z-index: -2;
+      animation: glitch-p 3.9s infinite linear alternate-reverse;
+    }
+    @keyframes glitch-c {
+      0%, 92%, 100% { transform: translate(0, 0); clip-path: inset(0 0 0 0); }
+      94% { transform: translate(-2px, 1px); clip-path: inset(20% 0 55% 0); }
+      97% { transform: translate(2px, -1px); clip-path: inset(60% 0 15% 0); }
+    }
+    @keyframes glitch-p {
+      0%, 91%, 100% { transform: translate(0, 0); clip-path: inset(0 0 0 0); }
+      93% { transform: translate(2px, 1px); clip-path: inset(65% 0 10% 0); }
+      96% { transform: translate(-2px, -1px); clip-path: inset(25% 0 50% 0); }
+    }
+
+    /* Timeline Progress Line */
+    .timeline-track {
+      position: absolute;
+      left: 11px;
+      top: 12px;
+      bottom: 12px;
+      width: 2px;
+      background: rgba(255, 255, 255, 0.1);
+      border-radius: 9999px;
+      overflow: hidden;
+    }
+    #timeline-fill {
+      width: 100%;
+      height: 0%;
+      background: linear-gradient(180deg, var(--cyan), var(--pink), var(--mint));
+      box-shadow: 0 0 12px var(--cyan);
+      transition: height 0.2s ease-out;
+    }
+
+    /* Active Year Button */
+    .year-tab {
+      transition: all 0.25s ease;
+    }
+    .year-tab.active {
+      background: linear-gradient(90deg, var(--cyan), var(--mint));
+      color: #05070d;
+      border-color: transparent;
+      font-weight: 700;
+      box-shadow: 0 0 18px rgba(0, 240, 255, 0.35);
+    }
+
+    /* Spotlight Panel Animation */
+    @keyframes spotlightIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .spotlight-animate {
+      animation: spotlightIn 0.32s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    /* Blinking Cursor */
+    .cursor-blink {
+      animation: blink 1s step-end infinite;
+    }
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+
+    /* Scroll Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Terminal Scrollbar */
+    #terminal-output::-webkit-scrollbar {
+      width: 6px;
+    }
+    #terminal-output::-webkit-scrollbar-thumb {
+      background: rgba(0, 240, 255, 0.25);
+      border-radius: 9999px;
+    }
+  </style>
+  <style>*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:Space Grotesk,system-ui,sans-serif;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:JetBrains Mono,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.container{width:100%}@media (min-width:640px){.container{max-width:640px}}@media (min-width:768px){.container{max-width:768px}}@media (min-width:1024px){.container{max-width:1024px}}@media (min-width:1280px){.container{max-width:1280px}}@media (min-width:1536px){.container{max-width:1536px}}.pointer-events-none{pointer-events:none}.visible{visibility:visible}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.-left-24{left:-6rem}.-left-\[33px\]{left:-33px}.-right-24{right:-6rem}.-top-24{top:-6rem}.bottom-0{bottom:0}.bottom-6{bottom:1.5rem}.left-1\/4{left:25%}.left-3\.5{left:.875rem}.right-6{right:1.5rem}.top-0{top:0}.top-1\/2{top:50%}.top-1\/3{top:33.333333%}.top-6{top:1.5rem}.isolate{isolation:isolate}.z-40{z-index:40}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:.25rem}.mb-10{margin-bottom:2.5rem}.mb-8{margin-bottom:2rem}.mt-0\.5{margin-top:.125rem}.mt-1{margin-top:.25rem}.mt-4{margin-top:1rem}.mt-6{margin-top:1.5rem}.mt-8{margin-top:2rem}.block{display:block}.flex{display:flex}.inline-flex{display:inline-flex}.grid{display:grid}.\!hidden{display:none!important}.hidden{display:none}.h-16{height:4rem}.h-2{height:.5rem}.h-2\.5{height:.625rem}.h-3{height:.75rem}.h-3\.5{height:.875rem}.h-4{height:1rem}.h-5{height:1.25rem}.h-64{height:16rem}.h-8{height:2rem}.h-80{height:20rem}.h-96{height:24rem}.w-16{width:4rem}.w-2{width:.5rem}.w-2\.5{width:.625rem}.w-3{width:.75rem}.w-3\.5{width:.875rem}.w-4{width:1rem}.w-5{width:1.25rem}.w-8{width:2rem}.w-80{width:20rem}.w-96{width:24rem}.w-full{width:100%}.max-w-2xl{max-width:42rem}.max-w-3xl{max-width:48rem}.max-w-7xl{max-width:80rem}.max-w-xl{max-width:36rem}.grow{flex-grow:1}.-translate-y-1\/2{--tw-translate-y:-50%}.-translate-y-1\/2,.transform{transform:translate(var(--tw-translate-x),var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}@keyframes pulse{50%{opacity:.5}}.animate-pulse{animation:pulse 2s cubic-bezier(.4,0,.6,1) infinite}.cursor-pointer{cursor:pointer}.resize{resize:both}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1\.5{gap:.375rem}.gap-10{gap:2.5rem}.gap-2{gap:.5rem}.gap-2\.5{gap:.625rem}.gap-3{gap:.75rem}.gap-3\.5{gap:.875rem}.gap-4{gap:1rem}.gap-6{gap:1.5rem}.gap-8{gap:2rem}.space-y-2>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.5rem*var(--tw-space-y-reverse))}.space-y-2\.5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.625rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.625rem*var(--tw-space-y-reverse))}.space-y-3>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.75rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.75rem*var(--tw-space-y-reverse))}.space-y-4>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem*var(--tw-space-y-reverse))}.space-y-5>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem*var(--tw-space-y-reverse))}.space-y-6>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem*var(--tw-space-y-reverse))}.self-start{align-self:flex-start}.overflow-hidden{overflow:hidden}.overflow-y-auto{overflow-y:auto}.scroll-smooth{scroll-behavior:smooth}.break-all{word-break:break-all}.rounded-2xl{border-radius:1rem}.rounded-3xl{border-radius:1.5rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:.5rem}.rounded-md{border-radius:.375rem}.rounded-xl{border-radius:.75rem}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-t{border-top-width:1px}.border-dashed{border-style:dashed}.border-cyberCyan{--tw-border-opacity:1;border-color:rgb(0 240 255/var(--tw-border-opacity,1))}.border-cyberCyan\/15{border-color:rgba(0,240,255,.15)}.border-cyberCyan\/20{border-color:rgba(0,240,255,.2)}.border-cyberCyan\/25{border-color:rgba(0,240,255,.25)}.border-cyberCyan\/30{border-color:rgba(0,240,255,.3)}.border-cyberCyan\/35{border-color:rgba(0,240,255,.35)}.border-cyberCyan\/40{border-color:rgba(0,240,255,.4)}.border-cyberCyan\/60{border-color:rgba(0,240,255,.6)}.border-cyberCyan\/70{border-color:rgba(0,240,255,.7)}.border-cyberPink\/35{border-color:rgba(255,0,85,.35)}.border-cyberPink\/40{border-color:rgba(255,0,85,.4)}.border-matrixMint{--tw-border-opacity:1;border-color:rgb(0 255 157/var(--tw-border-opacity,1))}.border-matrixMint\/30{border-color:rgba(0,255,157,.3)}.border-matrixMint\/40{border-color:rgba(0,255,157,.4)}.border-matrixMint\/50{border-color:rgba(0,255,157,.5)}.border-matrixMint\/60{border-color:rgba(0,255,157,.6)}.border-white\/10{border-color:hsla(0,0%,100%,.1)}.border-white\/15{border-color:hsla(0,0%,100%,.15)}.border-white\/20{border-color:hsla(0,0%,100%,.2)}.border-white\/5{border-color:hsla(0,0%,100%,.05)}.bg-\[\#050810\]\/70{background-color:rgba(5,8,16,.7)}.bg-\[\#060911\]{--tw-bg-opacity:1;background-color:rgb(6 9 17/var(--tw-bg-opacity,1))}.bg-\[\#080d18\]{--tw-bg-opacity:1;background-color:rgb(8 13 24/var(--tw-bg-opacity,1))}.bg-amber-400{--tw-bg-opacity:1;background-color:rgb(251 191 36/var(--tw-bg-opacity,1))}.bg-cyberCyan{--tw-bg-opacity:1;background-color:rgb(0 240 255/var(--tw-bg-opacity,1))}.bg-cyberCyan\/10{background-color:rgba(0,240,255,.1)}.bg-cyberPink{--tw-bg-opacity:1;background-color:rgb(255 0 85/var(--tw-bg-opacity,1))}.bg-cyberPink\/10{background-color:rgba(255,0,85,.1)}.bg-matrixMint{--tw-bg-opacity:1;background-color:rgb(0 255 157/var(--tw-bg-opacity,1))}.bg-matrixMint\/10{background-color:rgba(0,255,157,.1)}.bg-navyCard{--tw-bg-opacity:1;background-color:rgb(11 16 29/var(--tw-bg-opacity,1))}.bg-navyCard\/80{background-color:rgba(11,16,29,.8)}.bg-navyDeep{--tw-bg-opacity:1;background-color:rgb(17 24 44/var(--tw-bg-opacity,1))}.bg-obsidian{--tw-bg-opacity:1;background-color:rgb(5 7 13/var(--tw-bg-opacity,1))}.bg-obsidian\/70{background-color:rgba(5,7,13,.7)}.bg-obsidian\/80{background-color:rgba(5,7,13,.8)}.bg-obsidian\/85{background-color:rgba(5,7,13,.85)}.bg-obsidian\/90{background-color:rgba(5,7,13,.9)}.bg-obsidian\/95{background-color:rgba(5,7,13,.95)}.bg-transparent{background-color:transparent}.bg-gradient-to-r{background-image:linear-gradient(to right,var(--tw-gradient-stops))}.from-cyberCyan{--tw-gradient-from:#00f0ff var(--tw-gradient-from-position);--tw-gradient-to:rgba(0,240,255,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}.via-white{--tw-gradient-to:hsla(0,0%,100%,0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),#fff var(--tw-gradient-via-position),var(--tw-gradient-to)}.to-matrixMint{--tw-gradient-to:#00ff9d var(--tw-gradient-to-position)}.bg-clip-text{-webkit-background-clip:text;background-clip:text}.p-1{padding:.25rem}.p-2{padding:.5rem}.p-3\.5{padding:.875rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.p-8{padding:2rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-2\.5{padding-left:.625rem;padding-right:.625rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-3\.5{padding-left:.875rem;padding-right:.875rem}.px-4{padding-left:1rem;padding-right:1rem}.px-6{padding-left:1.5rem;padding-right:1.5rem}.px-8{padding-left:2rem;padding-right:2rem}.py-0\.5{padding-top:.125rem;padding-bottom:.125rem}.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-12{padding-top:3rem;padding-bottom:3rem}.py-16{padding-top:4rem;padding-bottom:4rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-2\.5{padding-top:.625rem;padding-bottom:.625rem}.py-3{padding-top:.75rem;padding-bottom:.75rem}.py-4{padding-top:1rem;padding-bottom:1rem}.py-8{padding-top:2rem;padding-bottom:2rem}.pl-10{padding-left:2.5rem}.pl-3{padding-left:.75rem}.pl-9{padding-left:2.25rem}.pr-4{padding-right:1rem}.pt-1{padding-top:.25rem}.pt-2{padding-top:.5rem}.text-center{text-align:center}.font-display{font-family:Space Grotesk,system-ui,sans-serif}.font-mono{font-family:JetBrains Mono,monospace}.font-sans{font-family:Space Grotesk,system-ui,sans-serif}.text-2xl{font-size:1.5rem;line-height:2rem}.text-4xl{font-size:2.25rem;line-height:2.5rem}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xs{font-size:.75rem;line-height:1rem}.font-bold{font-weight:700}.font-medium{font-weight:500}.font-semibold{font-weight:600}.uppercase{text-transform:uppercase}.leading-\[1\.08\]{line-height:1.08}.leading-relaxed{line-height:1.625}.leading-snug{line-height:1.375}.tracking-tight{letter-spacing:-.025em}.tracking-wide{letter-spacing:.025em}.tracking-wider{letter-spacing:.05em}.tracking-widest{letter-spacing:.1em}.text-cyberCyan{--tw-text-opacity:1;color:rgb(0 240 255/var(--tw-text-opacity,1))}.text-cyberPink{--tw-text-opacity:1;color:rgb(255 0 85/var(--tw-text-opacity,1))}.text-matrixMint{--tw-text-opacity:1;color:rgb(0 255 157/var(--tw-text-opacity,1))}.text-obsidian{--tw-text-opacity:1;color:rgb(5 7 13/var(--tw-text-opacity,1))}.text-slate-200{--tw-text-opacity:1;color:rgb(226 232 240/var(--tw-text-opacity,1))}.text-slate-300{--tw-text-opacity:1;color:rgb(203 213 225/var(--tw-text-opacity,1))}.text-slate-400{--tw-text-opacity:1;color:rgb(148 163 184/var(--tw-text-opacity,1))}.text-transparent{color:transparent}.text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.underline{text-decoration-line:underline}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.placeholder-slate-400::-moz-placeholder{--tw-placeholder-opacity:1;color:rgb(148 163 184/var(--tw-placeholder-opacity,1))}.placeholder-slate-400::placeholder{--tw-placeholder-opacity:1;color:rgb(148 163 184/var(--tw-placeholder-opacity,1))}.placeholder-slate-500::-moz-placeholder{--tw-placeholder-opacity:1;color:rgb(100 116 139/var(--tw-placeholder-opacity,1))}.placeholder-slate-500::placeholder{--tw-placeholder-opacity:1;color:rgb(100 116 139/var(--tw-placeholder-opacity,1))}.shadow-\[0_0_12px_\#00ff9d\]{--tw-shadow:0 0 12px #00ff9d;--tw-shadow-colored:0 0 12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-\[0_0_24px_rgba\(0\2c 240\2c 255\2c 0\.16\)\]{--tw-shadow:0 0 24px rgba(0,240,255,.16);--tw-shadow-colored:0 0 24px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-\[0_0_24px_rgba\(0\2c 240\2c 255\2c 0\.25\)\]{--tw-shadow:0 0 24px rgba(0,240,255,.25);--tw-shadow-colored:0 0 24px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-\[0_0_25px_rgba\(0\2c 255\2c 157\2c 0\.3\)\]{--tw-shadow:0 0 25px rgba(0,255,157,.3);--tw-shadow-colored:0 0 25px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-\[0_0_40px_rgba\(0\2c 240\2c 255\2c 0\.12\)\]{--tw-shadow:0 0 40px rgba(0,240,255,.12);--tw-shadow-colored:0 0 40px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-\[0_0_40px_rgba\(0\2c 240\2c 255\2c 0\.14\)\]{--tw-shadow:0 0 40px rgba(0,240,255,.14);--tw-shadow-colored:0 0 40px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.shadow-\[0_0_50px_rgba\(0\2c 240\2c 255\2c 0\.12\)\]{--tw-shadow:0 0 50px rgba(0,240,255,.12);--tw-shadow-colored:0 0 50px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.blur{--tw-blur:blur(8px)}.blur,.filter{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.backdrop-blur-xl{--tw-backdrop-blur:blur(24px)}.backdrop-blur-xl,.backdrop-filter{-webkit-backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia);backdrop-filter:var(--tw-backdrop-blur) var(--tw-backdrop-brightness) var(--tw-backdrop-contrast) var(--tw-backdrop-grayscale) var(--tw-backdrop-hue-rotate) var(--tw-backdrop-invert) var(--tw-backdrop-opacity) var(--tw-backdrop-saturate) var(--tw-backdrop-sepia)}.transition{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,-webkit-backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter;transition-property:color,background-color,border-color,text-decoration-color,fill,stroke,opacity,box-shadow,transform,filter,backdrop-filter,-webkit-backdrop-filter;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-all{transition-property:all;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.transition-colors{transition-property:color,background-color,border-color,text-decoration-color,fill,stroke;transition-timing-function:cubic-bezier(.4,0,.2,1);transition-duration:.15s}.duration-300{transition-duration:.3s}.selection\:bg-cyberCyan ::-moz-selection{--tw-bg-opacity:1;background-color:rgb(0 240 255/var(--tw-bg-opacity,1))}.selection\:bg-cyberCyan ::selection{--tw-bg-opacity:1;background-color:rgb(0 240 255/var(--tw-bg-opacity,1))}.selection\:text-obsidian ::-moz-selection{--tw-text-opacity:1;color:rgb(5 7 13/var(--tw-text-opacity,1))}.selection\:text-obsidian ::selection{--tw-text-opacity:1;color:rgb(5 7 13/var(--tw-text-opacity,1))}.selection\:bg-cyberCyan::-moz-selection{--tw-bg-opacity:1;background-color:rgb(0 240 255/var(--tw-bg-opacity,1))}.selection\:bg-cyberCyan::selection{--tw-bg-opacity:1;background-color:rgb(0 240 255/var(--tw-bg-opacity,1))}.selection\:text-obsidian::-moz-selection{--tw-text-opacity:1;color:rgb(5 7 13/var(--tw-text-opacity,1))}.selection\:text-obsidian::selection{--tw-text-opacity:1;color:rgb(5 7 13/var(--tw-text-opacity,1))}.hover\:border-cyberCyan\/40:hover{border-color:rgba(0,240,255,.4)}.hover\:border-cyberCyan\/60:hover{border-color:rgba(0,240,255,.6)}.hover\:border-cyberPink\/60:hover{border-color:rgba(255,0,85,.6)}.hover\:border-matrixMint\/60:hover{border-color:rgba(0,255,157,.6)}.hover\:bg-cyberCyan\/10:hover{background-color:rgba(0,240,255,.1)}.hover\:bg-cyberCyan\/15:hover{background-color:rgba(0,240,255,.15)}.hover\:bg-cyberCyan\/20:hover{background-color:rgba(0,240,255,.2)}.hover\:bg-cyberPink\/15:hover{background-color:rgba(255,0,85,.15)}.hover\:bg-matrixMint\/15:hover{background-color:rgba(0,255,157,.15)}.hover\:bg-white\/10:hover{background-color:hsla(0,0%,100%,.1)}.hover\:text-cyberCyan:hover{--tw-text-opacity:1;color:rgb(0 240 255/var(--tw-text-opacity,1))}.hover\:text-white:hover{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.hover\:underline:hover{text-decoration-line:underline}.focus\:border-cyberCyan:focus{--tw-border-opacity:1;border-color:rgb(0 240 255/var(--tw-border-opacity,1))}.focus\:shadow-\[0_0_16px_rgba\(0\2c 240\2c 255\2c 0\.2\)\]:focus{--tw-shadow:0 0 16px rgba(0,240,255,.2);--tw-shadow-colored:0 0 16px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.focus\:outline-none:focus{outline:2px solid transparent;outline-offset:2px}@media (min-width:640px){.sm\:inline-flex{display:inline-flex}.sm\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.sm\:flex-row{flex-direction:row}.sm\:items-end{align-items:flex-end}.sm\:p-12{padding:3rem}.sm\:p-8{padding:2rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:py-16{padding-top:4rem;padding-bottom:4rem}.sm\:text-3xl{font-size:1.875rem;line-height:2.25rem}.sm\:text-5xl{font-size:3rem;line-height:1}.sm\:text-\[13px\]{font-size:13px}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:.875rem;line-height:1.25rem}.sm\:text-xl{font-size:1.25rem;line-height:1.75rem}}@media (min-width:768px){.md\:flex{display:flex}.md\:hidden{display:none}.md\:w-80{width:20rem}.md\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.md\:flex-row{flex-direction:row}.md\:items-end{align-items:flex-end}}@media (min-width:1024px){.lg\:sticky{position:sticky}.lg\:top-24{top:6rem}.lg\:col-span-5{grid-column:span 5/span 5}.lg\:col-span-7{grid-column:span 7/span 7}.lg\:grid-cols-12{grid-template-columns:repeat(12,minmax(0,1fr))}.lg\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.lg\:px-8{padding-left:2rem;padding-right:2rem}.lg\:py-20{padding-top:5rem;padding-bottom:5rem}.lg\:text-4xl{font-size:2.25rem;line-height:2.5rem}.lg\:text-6xl{font-size:3.75rem;line-height:1}}</style>
+</head>
+<body class="font-sans antialiased selection:bg-cyberCyan selection:text-obsidian">
+  <!-- Scroll Progress Bar -->
+  <div id="scroll-progress"></div>
+
+  <!-- Background Layers -->
+  <div class="cyber-grid"></div>
+  <canvas id="cyber-canvas" aria-hidden="true"></canvas>
+  <div class="glow-orb bg-cyberCyan w-96 h-96 -top-24 -left-24"></div>
+  <div class="glow-orb bg-cyberPink w-96 h-96 top-1/3 -right-24"></div>
+  <div class="glow-orb bg-matrixMint w-80 h-80 bottom-0 left-1/4"></div>
+
+  <!-- Neon Toast Notification -->
+  <div
+    id="toast"
+    role="status"
+    aria-live="polite"
+    class="fixed bottom-6 right-6 z-50 hidden items-center gap-2 px-4 py-3 rounded-xl border border-matrixMint/60 bg-obsidian/95 text-matrixMint font-mono text-xs sm:text-sm shadow-[0_0_25px_rgba(0,255,157,0.3)]"
+  >
+    <i data-lucide="check-circle-2" class="w-4 h-4"></i>
+    <span id="toast-text">Copied!</span>
+  </div>
+
+  <!-- Sticky Top Navbar -->
+  <header class="sticky top-0 z-40 border-b border-cyberCyan/20 bg-obsidian/85 backdrop-blur-xl">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
+      <!-- Brand -->
+      <a href="#hero" class="flex items-center gap-2.5 font-bold tracking-wide text-white text-sm sm:text-base">
+        <span class="w-2.5 h-2.5 rounded-full bg-matrixMint shadow-[0_0_12px_#00ff9d]"></span>
+        <span>Mahmudjon <span class="text-cyberCyan">Cyber</span></span>
+        <span class="hidden sm:inline-flex font-mono text-xs px-2.5 py-0.5 rounded-full border border-cyberCyan/30 bg-cyberCyan/10 text-cyberCyan">@mahmudjon_cyber</span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex items-center gap-6 text-sm text-slate-300 font-medium">
+        <a href="#about" class="hover:text-cyberCyan transition-colors" data-i18n="nav_about">Men haqimda</a>
+        <a href="#credentials" class="hover:text-cyberCyan transition-colors" data-i18n="nav_creds">Sertifikatlar</a>
+        <a href="#services" class="hover:text-cyberCyan transition-colors" data-i18n="nav_services">Xizmatlar</a>
+        <a href="#contact" class="hover:text-cyberCyan transition-colors" data-i18n="nav_contact">Telegram</a>
+      </nav>
+
+      <!-- Language Switcher + Mobile Menu -->
+      <div class="flex items-center gap-2.5">
+        <div class="flex items-center p-1 rounded-xl bg-navyDeep border border-white/10 font-mono text-xs" role="group" aria-label="Language switcher">
+          <button type="button" onclick="setLanguage('uz')" id="btn-uz" class="px-2.5 py-1 rounded-lg transition-all bg-gradient-to-r from-cyberCyan to-matrixMint text-obsidian font-bold">UZ</button>
+          <button type="button" onclick="setLanguage('ru')" id="btn-ru" class="px-2.5 py-1 rounded-lg transition-all text-slate-400 hover:text-white">RU</button>
+          <button type="button" onclick="setLanguage('en')" id="btn-en" class="px-2.5 py-1 rounded-lg transition-all text-slate-400 hover:text-white">EN</button>
+        </div>
+        <button type="button" id="mobile-menu-btn" class="md:hidden p-2 rounded-lg border border-cyberCyan/30 text-cyberCyan hover:bg-cyberCyan/10" aria-label="Toggle Menu" aria-expanded="false" aria-controls="mobile-menu">
+          <i data-lucide="menu" class="w-5 h-5"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div id="mobile-menu" class="hidden md:hidden border-t border-cyberCyan/15 bg-obsidian/95 px-4 py-4 space-y-3 text-sm font-medium">
+      <a href="#about" class="block py-1 text-slate-200 hover:text-cyberCyan" data-i18n="nav_about">Men haqimda</a>
+      <a href="#credentials" class="block py-1 text-slate-200 hover:text-cyberCyan" data-i18n="nav_creds">Sertifikatlar</a>
+      <a href="#services" class="block py-1 text-slate-200 hover:text-cyberCyan" data-i18n="nav_services">Xizmatlar</a>
+      <a href="#contact" class="block py-1 text-slate-200 hover:text-cyberCyan" data-i18n="nav_contact">Telegram</a>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <!-- 1. Hero Section with Interactive Mini-Terminal -->
+    <section id="hero" class="py-12 sm:py-16 lg:py-20 grid lg:grid-cols-12 gap-10 items-center">
+      <!-- Left Info -->
+      <div class="lg:col-span-7 space-y-6">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-cyberCyan/35 bg-cyberCyan/10 font-mono text-xs text-cyberCyan">
+          <span class="w-2 h-2 rounded-full bg-cyberCyan animate-pulse"></span>
+          <span data-i18n="kicker">HANDLE: MAHMUDJON CYBER (@mahmudjon_cyber)</span>
+        </div>
+
+        <div class="space-y-2">
+          <h1 class="font-display font-bold text-4xl sm:text-5xl lg:text-6xl tracking-tight text-white leading-[1.08]">
+            <span class="glitch" data-text="Maxmudjon Makkamboyev">Maxmudjon Makkamboyev</span>
+          </h1>
+          <p class="font-mono text-lg sm:text-xl text-matrixMint font-semibold flex items-center gap-2">
+            <span>&gt;</span>
+            <span data-i18n="hero_role">Cybersecurity Researcher</span>
+            <span class="cursor-blink text-cyberPink">_</span>
+          </p>
+        </div>
+
+        <p class="text-slate-300 text-base sm:text-lg max-w-2xl leading-relaxed" data-i18n="hero_lead">
+          Amaliy kiberxavfsizlik tadqiqotchisi. TryHackMe Top 2% (mahmudjon), HTB Academy da CPTS ga tayyorgarlik, OSAI maqsadi va TUIT Kiberxavfsizlik klubi a'zosi (2026).
+        </p>
+
+        <!-- Status Badges -->
+        <div class="flex flex-wrap gap-2.5 font-mono text-xs">
+          <span class="px-3 py-1.5 rounded-full border border-matrixMint/40 bg-matrixMint/10 text-matrixMint inline-flex items-center gap-1.5">
+            <i data-lucide="trophy" class="w-3.5 h-3.5"></i>
+            TryHackMe Top 2% (mahmudjon)
+          </span>
+          <span class="px-3 py-1.5 rounded-full border border-cyberPink/40 bg-cyberPink/10 text-cyberPink inline-flex items-center gap-1.5">
+            <i data-lucide="flame" class="w-3.5 h-3.5"></i>
+            HTB Academy / CPTS (In Progress)
+          </span>
+          <span class="px-3 py-1.5 rounded-full border border-cyberCyan/35 bg-cyberCyan/10 text-cyberCyan inline-flex items-center gap-1.5">
+            <i data-lucide="target" class="w-3.5 h-3.5"></i>
+            OSAI (Target)
+          </span>
+          <span class="px-3 py-1.5 rounded-full border border-matrixMint/40 bg-navyDeep text-matrixMint inline-flex items-center gap-1.5">
+            <i data-lucide="shield" class="w-3.5 h-3.5"></i>
+            TUIT Cybersecurity Club (2026)
+          </span>
+          <span class="px-3 py-1.5 rounded-full border border-white/20 bg-navyDeep text-slate-200 inline-flex items-center gap-1.5">
+            <i data-lucide="terminal" class="w-3.5 h-3.5 text-cyberCyan"></i>
+            OffSec PEN-103 Training
+          </span>
+        </div>
+
+        <!-- CTAs -->
+        <div class="flex flex-wrap items-center gap-3.5 pt-2">
+          <a
+            href="https://t.me/mahmudjon_cyber"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-cyber px-6 py-3 rounded-xl font-bold text-sm sm:text-base text-white inline-flex items-center gap-2"
+          >
+            <i data-lucide="send" class="w-4 h-4"></i>
+            <span>Telegram: @mahmudjon_cyber</span>
+          </a>
+          <a
+            href="#about"
+            class="px-6 py-3 rounded-xl font-semibold text-sm sm:text-base border border-white/20 bg-navyDeep hover:border-cyberCyan/60 text-white transition-all inline-flex items-center gap-2"
+          >
+            <i data-lucide="compass" class="w-4 h-4 text-cyberCyan"></i>
+            <span data-i18n="cta_about">Men haqimda</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Right: Interactive Mini-Terminal -->
+      <div class="lg:col-span-5">
+        <div class="cyber-card rounded-2xl overflow-hidden border border-cyberCyan/35 shadow-[0_0_40px_rgba(0,240,255,0.14)]">
+          <!-- Header -->
+          <div class="flex items-center justify-between px-4 py-3 bg-[#060911] border-b border-cyberCyan/20">
+            <div class="flex items-center gap-2">
+              <span class="w-3 h-3 rounded-full bg-cyberPink"></span>
+              <span class="w-3 h-3 rounded-full bg-amber-400"></span>
+              <span class="w-3 h-3 rounded-full bg-matrixMint"></span>
+            </div>
+            <span class="font-mono text-xs text-slate-400">mahmudjon@cyber:~#</span>
+          </div>
+
+          <!-- Quick Command Pills -->
+          <div class="px-4 py-2.5 bg-[#080d18] border-b border-white/5 flex flex-wrap gap-1.5 font-mono text-[11px]">
+            <button type="button" onclick="runCommand('help')" class="px-2.5 py-1 rounded-md bg-navyDeep border border-cyberCyan/30 text-cyberCyan hover:bg-cyberCyan/15 transition-colors">help</button>
+            <button type="button" onclick="runCommand('whoami')" class="px-2.5 py-1 rounded-md bg-navyDeep border border-cyberCyan/30 text-cyberCyan hover:bg-cyberCyan/15 transition-colors">whoami</button>
+            <button type="button" onclick="runCommand('status')" class="px-2.5 py-1 rounded-md bg-navyDeep border border-matrixMint/30 text-matrixMint hover:bg-matrixMint/15 transition-colors">status</button>
+            <button type="button" onclick="runCommand('tuit')" class="px-2.5 py-1 rounded-md bg-navyDeep border border-cyberPink/35 text-cyberPink hover:bg-cyberPink/15 transition-colors">tuit</button>
+            <button type="button" onclick="runCommand('certs')" class="px-2.5 py-1 rounded-md bg-navyDeep border border-white/20 text-slate-200 hover:bg-white/10 transition-colors">certs</button>
+            <button type="button" onclick="runCommand('clear')" class="px-2.5 py-1 rounded-md bg-navyDeep border border-white/15 text-slate-400 hover:text-white transition-colors">clear</button>
+          </div>
+
+          <!-- Output Log -->
+          <div id="terminal-output" class="p-4 font-mono text-xs sm:text-[13px] leading-relaxed h-64 overflow-y-auto space-y-2.5 bg-[#050810]/70">
+            <div id="term-welcome" class="text-slate-400">CyberShell v2.7 — <span class="text-cyberCyan">help</span> buyrug'ini yozing yoki yuqoridagi tugmalarni bosing.</div>
+          </div>
+
+          <!-- Command Input -->
+          <form id="terminal-form" class="flex items-center gap-2 px-4 py-3 bg-[#060911] border-t border-cyberCyan/20 font-mono text-xs sm:text-sm">
+            <span class="text-matrixMint font-bold">$</span>
+            <input
+              id="terminal-input"
+              aria-label="Terminal command"
+              type="text"
+              autocomplete="off"
+              spellcheck="false"
+              placeholder="help, whoami, status, tuit, certs, clear"
+              class="w-full bg-transparent text-white placeholder-slate-500 focus:outline-none"
+            />
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Interactive "Men haqimda" Timeline & Stage Spotlight -->
+    <section id="about" class="py-16 border-t border-white/10 reveal">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+        <div>
+          <span class="font-mono text-cyberCyan text-xs sm:text-sm tracking-widest uppercase">01 // TIMELINE</span>
+          <h2 class="font-display font-bold text-2xl sm:text-3xl lg:text-4xl text-white mt-1" data-i18n="about_heading">Men haqimda</h2>
+        </div>
+
+        <!-- Interactive Year Selector -->
+        <div class="flex flex-wrap gap-2 font-mono text-xs sm:text-sm" id="year-tabs" role="tablist" aria-label="Journey years">
+          <button type="button" onclick="selectYear('2023')" class="year-tab px-3.5 py-2 rounded-xl border border-white/15 bg-navyCard text-slate-300 hover:border-cyberCyan/60" data-year="2023" role="tab">2023</button>
+          <button type="button" onclick="selectYear('2024')" class="year-tab px-3.5 py-2 rounded-xl border border-white/15 bg-navyCard text-slate-300 hover:border-cyberCyan/60" data-year="2024" role="tab">2024</button>
+          <button type="button" onclick="selectYear('2025')" class="year-tab px-3.5 py-2 rounded-xl border border-white/15 bg-navyCard text-slate-300 hover:border-cyberCyan/60" data-year="2025" role="tab">2025</button>
+          <button type="button" onclick="selectYear('2026')" class="year-tab px-3.5 py-2 rounded-xl border border-white/15 bg-navyCard text-slate-300 hover:border-cyberCyan/60" data-year="2026" role="tab">2026</button>
+          <button type="button" onclick="selectYear('2027')" class="year-tab active px-3.5 py-2 rounded-xl border border-white/15 bg-navyCard text-slate-300 hover:border-cyberCyan/60" data-year="2027" role="tab">2027</button>
+        </div>
+      </div>
+
+      <p class="text-slate-300 max-w-3xl mb-10 text-base sm:text-lg leading-relaxed" data-i18n="about_intro">
+        Dasturlashdan boshlangan yo'lim kiberxavfsizlik tadqiqotlari, CTF musobaqalari va TUIT Kiberxavfsizlik klubiga ulandi. Istalgan yilni bosing yoki pastga aylantiring!
+      </p>
+
+      <div class="grid lg:grid-cols-12 gap-8 items-start">
+        <!-- Left: Vertical Scroll-Reactive Timeline -->
+        <div class="lg:col-span-7 relative pl-9 space-y-5" id="timeline-container">
+          <div class="timeline-track">
+            <div id="timeline-fill"></div>
+          </div>
+          <div id="timeline-list" class="space-y-4"></div>
+        </div>
+
+        <!-- Right: Sticky Stage Spotlight Panel -->
+        <div class="lg:col-span-5 lg:sticky lg:top-24">
+          <div id="stage-spotlight" class="cyber-card rounded-3xl p-6 sm:p-8 border border-cyberCyan/40 shadow-[0_0_40px_rgba(0,240,255,0.12)] space-y-5">
+            <!-- Dynamically populated by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Certificates & Training Section with Live Search + Filter -->
+    <section id="credentials" class="py-16 border-t border-white/10 reveal">
+      <div class="flex flex-col gap-6 mb-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+          <div>
+            <span class="font-mono text-cyberCyan text-xs sm:text-sm tracking-widest uppercase">02 // CREDENTIALS</span>
+            <h2 class="font-display font-bold text-2xl sm:text-3xl text-white mt-1" data-i18n="creds_heading">Tasdiqlangan sertifikatlar (7) va OffSec Training</h2>
+          </div>
+
+          <!-- Live Search Bar -->
+          <div class="relative w-full md:w-80">
+            <i data-lucide="search" class="w-4 h-4 text-cyberCyan absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+            <input
+              id="cert-search"
+              aria-label="Search certificates"
+              type="text"
+              placeholder="Qidirish (nomi yoki ID)..."
+              class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-navyCard border border-cyberCyan/25 text-white placeholder-slate-400 font-mono text-xs sm:text-sm focus:outline-none focus:border-cyberCyan focus:shadow-[0_0_16px_rgba(0,240,255,0.2)] transition-all"
+            />
+          </div>
+        </div>
+
+        <!-- Category Filter Buttons -->
+        <div class="flex flex-wrap gap-2 font-mono text-xs" id="filter-buttons">
+          <button type="button" class="filter-btn px-3.5 py-2 rounded-xl border border-cyberCyan bg-cyberCyan text-obsidian font-bold transition-all" data-filter="all" data-i18n="filter_all">Barchasi</button>
+          <button type="button" class="filter-btn px-3.5 py-2 rounded-xl border border-white/15 bg-navyCard text-slate-300 hover:border-matrixMint/60 transition-all" data-filter="training">OffSec Training</button>
+          <button type="button" class="filter-btn px-3.5 py-2 rounded-xl border border-white/15 bg-navyCard text-slate-300 hover:border-cyberCyan/60 transition-all" data-filter="tryhackme">TryHackMe</button>
+          <button type="button" class="filter-btn px-3.5 py-2 rounded-xl border border-white/15 bg-navyCard text-slate-300 hover:border-cyberCyan/60 transition-all" data-filter="cybrary">Cybrary</button>
+          <button type="button" class="filter-btn px-3.5 py-2 rounded-xl border border-white/15 bg-navyCard text-slate-300 hover:border-cyberPink/60 transition-all" data-filter="opswat">OPSWAT</button>
+          <button type="button" class="filter-btn px-3.5 py-2 rounded-xl border border-white/15 bg-navyCard text-slate-300 hover:border-cyberCyan/60 transition-all" data-filter="mohirdev">Mohirdev</button>
+        </div>
+      </div>
+
+      <!-- Cards Grid -->
+      <div id="cards-grid" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+      <div id="no-results" class="hidden text-center py-12 font-mono text-sm text-slate-400 border border-dashed border-white/15 rounded-2xl mt-4">
+        Hech narsa topilmadi.
+      </div>
+    </section>
+
+    <section id="services" class="py-16 border-t border-white/10 reveal">
+      <h2 class="font-display font-bold text-2xl sm:text-3xl text-white mb-8" data-i18n="svc_heading">Xizmatlar</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+        <article class="cyber-card rounded-2xl p-6 flex flex-col gap-4">
+          <i data-lucide="bot" class="w-8 h-8 text-cyberCyan"></i>
+          <h3 class="font-display font-bold text-lg text-white" data-i18n="svc_bot">Telegram bot yasash</h3>
+          <p class="text-slate-300 text-sm leading-relaxed grow" data-i18n="svc_bot_d">Biznes, kurs yoki jamoa uchun buyruqlar, tugmalar, ma'lumotlar bazasi va admin paneliga ega botlar.</p>
+          <p class="font-mono font-bold text-lg text-matrixMint" data-i18n="price_bot">500 000 so'mdan</p>
+          <a href="https://t.me/mahmudjon_cyber" target="_blank" rel="noopener noreferrer" class="btn-cyber self-start px-4 py-2 rounded-lg font-bold text-sm text-white" data-i18n="svc_order">Buyurtma berish</a>
+        </article>
+        <article class="cyber-card rounded-2xl p-6 flex flex-col gap-4">
+          <i data-lucide="globe" class="w-8 h-8 text-cyberCyan"></i>
+          <h3 class="font-display font-bold text-lg text-white" data-i18n="svc_web">Web sayt yasash</h3>
+          <p class="text-slate-300 text-sm leading-relaxed grow" data-i18n="svc_web_d">Portfolio, landing va biznes saytlari: telefonga mos, tez va zamonaviy dizayn.</p>
+          <p class="font-mono font-bold text-lg text-matrixMint" data-i18n="price_web">1 500 000 so'mdan</p>
+          <a href="https://t.me/mahmudjon_cyber" target="_blank" rel="noopener noreferrer" class="btn-cyber self-start px-4 py-2 rounded-lg font-bold text-sm text-white" data-i18n="svc_order">Buyurtma berish</a>
+        </article>
+        <article class="cyber-card rounded-2xl p-6 flex flex-col gap-4">
+          <i data-lucide="shield-check" class="w-8 h-8 text-cyberCyan"></i>
+          <h3 class="font-display font-bold text-lg text-white" data-i18n="svc_audit">Xavfsizlik auditi</h3>
+          <p class="text-slate-300 text-sm leading-relaxed grow" data-i18n="svc_audit_d">Sayt va tizimlaringizni zaifliklarga tekshirish va tuzatish bo'yicha hisobot. Faqat egasining yozma ruxsati bilan.</p>
+          <p class="font-mono font-bold text-lg text-matrixMint" data-i18n="price_audit">2 000 000 so'mdan</p>
+          <a href="https://t.me/mahmudjon_cyber" target="_blank" rel="noopener noreferrer" class="btn-cyber self-start px-4 py-2 rounded-lg font-bold text-sm text-white" data-i18n="svc_order">Buyurtma berish</a>
+        </article>
+      </div>
+      <p class="mt-6 text-xs font-mono text-slate-400" data-i18n="price_note">Aniq narx loyiha hajmiga qarab kelishiladi. Domen, hosting va server xarajatlari alohida.</p>
+    </section>
+
+    <!-- 4. Telegram-Only Contact Section -->
+    <section id="contact" class="py-16 border-t border-white/10 reveal">
+      <div class="cyber-card rounded-3xl p-8 sm:p-12 text-center border border-cyberCyan/35 shadow-[0_0_50px_rgba(0,240,255,0.12)] max-w-3xl mx-auto space-y-6">
+        <div class="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-cyberCyan/10 border border-cyberCyan/40 text-cyberCyan mx-auto shadow-[0_0_24px_rgba(0,240,255,0.25)]">
+          <i data-lucide="send" class="w-8 h-8"></i>
+        </div>
+        <div class="space-y-2">
+          <h2 class="font-display font-bold text-2xl sm:text-3xl text-white" data-i18n="contact_title">Telegram orqali bog'laning</h2>
+          <p class="text-slate-300 text-sm sm:text-base max-w-xl mx-auto leading-relaxed" data-i18n="contact_desc">
+            Hamkorlik, kiberxavfsizlik bo'yicha savollar yoki CTF jamoalari uchun menga to'g'ridan-to'g'ri Telegram'da yozing.
+          </p>
+        </div>
+        <div>
+          <a
+            href="https://t.me/mahmudjon_cyber"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-cyber px-8 py-4 rounded-xl font-bold text-base text-white inline-flex items-center gap-3"
+          >
+            <i data-lucide="send" class="w-5 h-5"></i>
+            <span>@mahmudjon_cyber</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-cyberCyan/15 bg-obsidian/90 mt-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs font-mono text-slate-400">
+      <div>© 2027 <span class="text-white">Mahmudjon Cyber</span> (<span class="text-cyberCyan">@mahmudjon_cyber</span>) • Maxmudjon Makkamboyev</div>
+      <a href="https://t.me/mahmudjon_cyber" target="_blank" rel="noopener noreferrer" class="text-matrixMint hover:underline inline-flex items-center gap-2">
+        <span class="w-2 h-2 rounded-full bg-matrixMint"></span>
+        t.me/mahmudjon_cyber
+      </a>
+    </div>
+  </footer>
+
+  <script>
+    // =========================================================
+    // 1. DATA & 3-LANGUAGE TRANSLATIONS (UZ Default, RU, EN)
+    // =========================================================
+    const translations = {
+      uz: {
+        term_welcome: "CyberShell v2.7 — <span class=\"text-cyberCyan\">help</span> buyrug'ini yozing yoki yuqoridagi tugmalarni bosing.",
+        nav_services: "Xizmatlar",
+        svc_heading: "Xizmatlar",
+        svc_order: "Buyurtma berish",
+        svc_bot: "Telegram bot yasash",
+        svc_bot_d: "Biznes, kurs yoki jamoa uchun buyruqlar, tugmalar, ma'lumotlar bazasi va admin paneliga ega botlar.",
+        svc_web: "Web sayt yasash",
+        svc_web_d: "Portfolio, landing va biznes saytlari: telefonga mos, tez va zamonaviy dizayn.",
+        svc_audit: "Xavfsizlik auditi",
+        svc_audit_d: "Sayt va tizimlaringizni zaifliklarga tekshirish va tuzatish bo'yicha hisobot. Faqat egasining yozma ruxsati bilan.",
+        price_bot: "500 000 so'mdan",
+        price_web: "1 500 000 so'mdan",
+        price_audit: "2 000 000 so'mdan",
+        price_note: "Aniq narx loyiha hajmiga qarab kelishiladi. Domen, hosting va server xarajatlari alohida.",
+        nav_about: "Men haqimda",
+        nav_creds: "Sertifikatlar",
+        nav_contact: "Telegram",
+        kicker: "HANDLE: MAHMUDJON CYBER (@mahmudjon_cyber)",
+        hero_role: "Cybersecurity Researcher",
+        hero_lead: "Amaliy kiberxavfsizlik tadqiqotchisi. TryHackMe Top 2% (mahmudjon), HTB Academy da CPTS ga tayyorgarlik, OSAI maqsadi va TUIT Kiberxavfsizlik klubi a'zosi (2026).",
+        cta_about: "Men haqimda",
+        about_heading: "Men haqimda",
+        about_intro: "Dasturlashdan boshlangan yo'lim kiberxavfsizlik tadqiqotlari, CTF musobaqalari va TUIT Kiberxavfsizlik klubiga ulandi. Istalgan yilni bosing yoki pastga aylantiring!",
+        creds_heading: "Tasdiqlangan sertifikatlar (7) va OffSec Training",
+        search_placeholder: "Qidirish (nomi yoki ID)...",
+        filter_all: "Barchasi",
+        btn_copy: "ID nusxalash",
+        toast_copied: "ID nusxalandi: ",
+        training_note: "Training Completed (ID / rasmsiz)",
+        no_results: "Hech narsa topilmadi.",
+        contact_title: "Telegram orqali bog'laning",
+        contact_desc: "Hamkorlik, kiberxavfsizlik bo'yicha savollar yoki CTF jamoalari uchun menga to'g'ridan-to'g'ri Telegram'da yozing.",
+        spotlight_label: "BOSQICH TAFSILOTLARI",
+        focus_label: "Asosiy yo'nalish",
+        timeline: [
+          {
+            year: "2023",
+            title: "Dasturlashga kirish",
+            shortDesc: "Python, HTML, CSS va asosiy dasturlash tushunchalaridan boshladim.",
+            fullDesc: "IT sohasiga ilk qadamimni dasturlash bilan qo'ydim. Python yordamida mantiqiy fikrlash va skriptlar yozishni, HTML hamda CSS orqali veb-sahifalar yaratishni o'rgandim.",
+            status: "FOUNDATION",
+            focus: "Web & Scripting",
+            tags: ["Python", "HTML", "CSS", "Programming Basics"]
+          },
+          {
+            year: "2024",
+            title: "Kiberxavfsizlikka qiziqish",
+            shortDesc: "Xakerlik va axborot xavfsizligiga qiziqib, mustaqil o'rgana boshladim.",
+            fullDesc: "Tizimlar qanday ishlashi va ularni qanday himoya qilish qiziqishimni oshirdi. Etik xakerlik, tarmoq asoslari va Linux muhitini mustaqil ravishda o'rganishga kirishdim.",
+            status: "SELF-STUDY",
+            focus: "Ethical Hacking",
+            tags: ["Linux", "Networking", "Security Fundamentals"]
+          },
+          {
+            year: "2025",
+            title: "O'rganish va amaliyot",
+            shortDesc: "Bilimlarimni chuqurlashtirib, amaliy laboratoriyalarda mashq qildim.",
+            fullDesc: "Nazariy bilimlarni haqiqiy laboratoriya muhitida sinab ko'rdim. Cybrary kurslarini tugatdim va zaifliklarni tahlil qilish bo'yicha amaliy ko'nikmalarimni mustahkamladim.",
+            status: "PRACTICE",
+            focus: "Labs & Analysis",
+            tags: ["Cybrary", "Hands-On Labs", "Vulnerability Analysis"]
+          },
+          {
+            year: "2026",
+            title: "Musobaqalar, CTF va TUIT Klubi",
+            shortDesc: "Cyberkent 4.0, onlayn CTF musobaqalari va TUIT Kiberxavfsizlik klubiga qo'shildim.",
+            fullDesc: "Cyberkent 4.0 hamda turli onlayn CTF musobaqalarida qatnashdim va TUIT Kiberxavfsizlik klubiga qo'shildim. TryHackMe Advent of Cyber 2026 va OPSWAT ICIP sertifikatlarini qo'lga kiritdim.",
+            status: "COMPETITIONS",
+            focus: "CTF & Cyber Club",
+            tags: ["TUIT Cyber Club", "Cyberkent 4.0", "Online CTF", "THM AoC 2026", "OPSWAT ICIP"]
+          },
+          {
+            year: "2027",
+            title: "Davomiy izlanishlar",
+            shortDesc: "Hozir ham kiberxavfsizlik sohasida chuqur izlanishlar olib boryapman.",
+            fullDesc: "TryHackMe Top 2% darajasidaman, HTB Academy da CPTS hamda OSAI maqsadlari sari tayyorlanib, TUIT Kiberxavfsizlik klubidagi faoliyatimni davom ettiryapman.",
+            status: "ACTIVE NOW",
+            focus: "Research & CPTS",
+            tags: ["TryHackMe Top 2%", "HTB CPTS", "OSAI", "Ongoing Research"]
+          }
+        ]
+      },
+      ru: {
+        term_welcome: "CyberShell v2.7 — <span class=\"text-cyberCyan\">help</span> — введите команду или нажмите кнопки выше.",
+        nav_services: "Услуги",
+        svc_heading: "Услуги",
+        svc_order: "Заказать",
+        svc_bot: "Разработка Telegram-ботов",
+        svc_bot_d: "Боты для бизнеса, курсов и команд: команды, кнопки, база данных и админ-панель.",
+        svc_web: "Создание веб-сайтов",
+        svc_web_d: "Портфолио, лендинги и бизнес-сайты: адаптивные, быстрые, с современным дизайном.",
+        svc_audit: "Аудит безопасности",
+        svc_audit_d: "Проверка сайтов и систем на уязвимости и отчёт с рекомендациями. Только с письменного разрешения владельца.",
+        price_bot: "от 500 000 сум",
+        price_web: "от 1 500 000 сум",
+        price_audit: "от 2 000 000 сум",
+        price_note: "Точная цена зависит от объёма проекта. Домен, хостинг и сервер оплачиваются отдельно.",
+        nav_about: "Обо мне",
+        nav_creds: "Сертификаты",
+        nav_contact: "Telegram",
+        kicker: "ХЭНДЛ: MAHMUDJON CYBER (@mahmudjon_cyber)",
+        hero_role: "Cybersecurity Researcher",
+        hero_lead: "Исследователь кибербезопасности. TryHackMe Top 2% (mahmudjon), подготовка к HTB CPTS, цель OSAI и участник клуба кибербезопасности TUIT (2026).",
+        cta_about: "Обо мне",
+        about_heading: "Обо мне",
+        about_intro: "Путь начался с программирования и привёл к исследованиям безопасности, CTF и клубу кибербезопасности TUIT. Выберите любой год или прокрутите вниз!",
+        creds_heading: "Подтверждённые сертификаты (7) и OffSec Training",
+        search_placeholder: "Поиск (название или ID)...",
+        filter_all: "Все",
+        btn_copy: "Копировать ID",
+        toast_copied: "ID скопирован: ",
+        training_note: "Training Completed (без ID / фото)",
+        no_results: "Ничего не найдено.",
+        contact_title: "Связаться в Telegram",
+        contact_desc: "По вопросам сотрудничества, кибербезопасности или участия в CTF пишите мне напрямую в Telegram.",
+        spotlight_label: "ДЕТАЛИ ЭТАПА",
+        focus_label: "Основной фокус",
+        timeline: [
+          {
+            year: "2023",
+            title: "Старт в программировании",
+            shortDesc: "Начал с Python, HTML, CSS и базовых концепций разработки.",
+            fullDesc: "Сделал первый шаг в IT через программирование. Осваивал логику и скрипты на Python, а также основы веб-разработки с HTML и CSS.",
+            status: "FOUNDATION",
+            focus: "Web & Scripting",
+            tags: ["Python", "HTML", "CSS", "Programming Basics"]
+          },
+          {
+            year: "2024",
+            title: "Интерес к кибербезопасности",
+            shortDesc: "Увлёкся этичным хакингом и начал самостоятельное обучение.",
+            fullDesc: "Заинтересовался устройством систем и их защитой. Начал самостоятельно изучать основы этичного хакинга, сетей и Linux.",
+            status: "SELF-STUDY",
+            focus: "Ethical Hacking",
+            tags: ["Linux", "Networking", "Security Fundamentals"]
+          },
+          {
+            year: "2025",
+            title: "Обучение и практика",
+            shortDesc: "Углубил знания и закрепил их в практических лабораториях.",
+            fullDesc: "Применял теорию на практике в лабораторных средах. Прошёл курсы Cybrary и оттачивал навыки анализа уязвимостей.",
+            status: "PRACTICE",
+            focus: "Labs & Analysis",
+            tags: ["Cybrary", "Hands-On Labs", "Vulnerability Analysis"]
+          },
+          {
+            year: "2026",
+            title: "Соревнования, CTF и клуб TUIT",
+            shortDesc: "Участвовал в Cyberkent 4.0, онлайн-CTF и вступил в клуб кибербезопасности TUIT.",
+            fullDesc: "Принимал участие в Cyberkent 4.0 и онлайн-CTF, вступил в клуб кибербезопасности TUIT. Получил сертификаты TryHackMe Advent of Cyber 2026 и OPSWAT ICIP.",
+            status: "COMPETITIONS",
+            focus: "CTF & Cyber Club",
+            tags: ["TUIT Cyber Club", "Cyberkent 4.0", "Online CTF", "THM AoC 2026", "OPSWAT ICIP"]
+          },
+          {
+            year: "2027",
+            title: "Продолжение исследований",
+            shortDesc: "Продолжаю активные исследования в сфере кибербезопасности.",
+            fullDesc: "Держу рейтинг TryHackMe Top 2%, готовлюсь к HTB CPTS и OSAI, а также продолжаю участвовать в жизни клуба кибербезопасности TUIT.",
+            status: "ACTIVE NOW",
+            focus: "Research & CPTS",
+            tags: ["TryHackMe Top 2%", "HTB CPTS", "OSAI", "Ongoing Research"]
+          }
+        ]
+      },
+      en: {
+        term_welcome: "CyberShell v2.7 — <span class=\"text-cyberCyan\">help</span> — type it or press the buttons above.",
+        nav_services: "Services",
+        svc_heading: "Services",
+        svc_order: "Order",
+        svc_bot: "Telegram Bot Development",
+        svc_bot_d: "Bots for businesses, courses and teams: commands, buttons, database and admin panel.",
+        svc_web: "Website Development",
+        svc_web_d: "Portfolio, landing and business sites: responsive, fast and modern.",
+        svc_audit: "Security Audit",
+        svc_audit_d: "Testing your sites and systems for vulnerabilities, with a remediation report. Only with the owner's written permission.",
+        price_bot: "From 500,000 UZS",
+        price_web: "From 1,500,000 UZS",
+        price_audit: "From 2,000,000 UZS",
+        price_note: "The final price depends on project scope. Domain, hosting and server costs are separate.",
+        nav_about: "About Me",
+        nav_creds: "Certificates",
+        nav_contact: "Telegram",
+        kicker: "HANDLE: MAHMUDJON CYBER (@mahmudjon_cyber)",
+        hero_role: "Cybersecurity Researcher",
+        hero_lead: "Hands-on cybersecurity researcher. TryHackMe Top 2% (mahmudjon), preparing for HTB CPTS, targeting OSAI, and member of the TUIT Cybersecurity Club (2026).",
+        cta_about: "About Me",
+        about_heading: "About Me",
+        about_intro: "Started in programming and evolved into cybersecurity research, CTF competitions, and the TUIT Cybersecurity Club. Click any year or scroll down!",
+        creds_heading: "Verified Certificates (7) & OffSec Training",
+        search_placeholder: "Search (title or ID)...",
+        filter_all: "All",
+        btn_copy: "Copy ID",
+        toast_copied: "ID copied: ",
+        training_note: "Training Completed (no ID / image)",
+        no_results: "No matching items found.",
+        contact_title: "Connect on Telegram",
+        contact_desc: "For collaborations, cybersecurity inquiries, or CTF teams, message me directly on Telegram.",
+        spotlight_label: "STAGE SPOTLIGHT",
+        focus_label: "Primary Focus",
+        timeline: [
+          {
+            year: "2023",
+            title: "Started Programming",
+            shortDesc: "Began with Python, HTML, CSS, and foundational dev concepts.",
+            fullDesc: "Took my first steps into tech through programming. Learned scripting and logical problem-solving with Python alongside web basics using HTML and CSS.",
+            status: "FOUNDATION",
+            focus: "Web & Scripting",
+            tags: ["Python", "HTML", "CSS", "Programming Basics"]
+          },
+          {
+            year: "2024",
+            title: "Cybersecurity Interest",
+            shortDesc: "Got into ethical hacking and started self-directed learning.",
+            fullDesc: "Became deeply curious about how systems work and how they are secured. Began independently studying ethical hacking, networking fundamentals, and Linux.",
+            status: "SELF-STUDY",
+            focus: "Ethical Hacking",
+            tags: ["Linux", "Networking", "Security Fundamentals"]
+          },
+          {
+            year: "2025",
+            title: "Deepened Study & Practice",
+            shortDesc: "Strengthened core theory through hands-on lab environments.",
+            fullDesc: "Focused on applying knowledge inside real lab environments. Completed Cybrary courses and sharpened practical vulnerability analysis skills.",
+            status: "PRACTICE",
+            focus: "Labs & Analysis",
+            tags: ["Cybrary", "Hands-On Labs", "Vulnerability Analysis"]
+          },
+          {
+            year: "2026",
+            title: "Competitions, CTF & TUIT Club",
+            shortDesc: "Competed in Cyberkent 4.0, online CTFs, and joined the TUIT Cybersecurity Club.",
+            fullDesc: "Participated in Cyberkent 4.0 and online CTF challenges, and joined the TUIT Cybersecurity Club. Earned TryHackMe Advent of Cyber 2026 and OPSWAT ICIP certificates.",
+            status: "COMPETITIONS",
+            focus: "CTF & Cyber Club",
+            tags: ["TUIT Cyber Club", "Cyberkent 4.0", "Online CTF", "THM AoC 2026", "OPSWAT ICIP"]
+          },
+          {
+            year: "2027",
+            title: "Ongoing Research",
+            shortDesc: "Continuing active research and skill building in cybersecurity.",
+            fullDesc: "Ranked TryHackMe Top 2% while preparing for HTB CPTS and OSAI, and continuing active involvement with the TUIT Cybersecurity Club.",
+            status: "ACTIVE NOW",
+            focus: "Research & CPTS",
+            tags: ["TryHackMe Top 2%", "HTB CPTS", "OSAI", "Ongoing Research"]
+          }
+        ]
+      }
+    };
+
+    const credentials = [
+      { group: "training", issuer: "OffSec • Training", title: "PEN-103", date: "Completed", id: null },
+      { group: "tryhackme", issuer: "TryHackMe", title: "Advent of Cyber 2026", date: "1 Jan 2027", id: "THM-4OT3H17TZR" },
+      { group: "tryhackme", issuer: "TryHackMe", title: "Advent of Cyber 2026 SideQuest", date: "1 Jan 2027", id: "THM-SU7KKZVATJ" },
+      { group: "mohirdev", issuer: "Mohirdev", title: "Kali Linux asoslari", date: "28 Dec 2026", id: "prac-f4407d08" },
+      { group: "opswat", issuer: "OPSWAT Academy", title: "Introduction to Critical Infrastructure Protection (ICIP)", date: "27 Dec 2026", id: "n96fWXJslw" },
+      { group: "cybrary", issuer: "Cybrary", title: "Careers in Cybersecurity", date: "14 Jan 2026", id: "CC-2979c046-801f-47f1-8deb-be6283db69ac" },
+      { group: "cybrary", issuer: "Cybrary", title: "Offensive Security Operations", date: "12 Jan 2026", id: "CC-d0ebf337-0536-4604-8947-857e47fa51a1" },
+      { group: "cybrary", issuer: "Cybrary", title: "Cybrary Orientation", date: "28 Aug 2025", id: "CC-dd6c49fa-2f52-4651-9c18-7295daf3b5ac" }
+    ];
+
+    let activeLang = "uz";
+    let activeYear = "2027";
+    let activeFilter = "all";
+    let searchQuery = "";
+    let toastTimer = null;
+
+    // Safe HTML escape for terminal output
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#039;");
+    }
+
+    // Toast Helper
+    function showToast(text) {
+      const toast = document.getElementById("toast");
+      const toastText = document.getElementById("toast-text");
+      toastText.textContent = text;
+      toast.classList.remove("hidden");
+      toast.classList.add("flex");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.add("hidden");
+        toast.classList.remove("flex");
+      }, 2200);
+    }
+
+    // Copy helper: Clipboard API first, then the legacy fallback
+    function copyText(value) {
+      const t = translations[activeLang];
+      const done = () => showToast(t.toast_copied + value);
+      const fallback = () => {
+        const temp = document.createElement("textarea");
+        temp.value = value;
+        temp.setAttribute("readonly", "");
+        temp.style.position = "fixed";
+        temp.style.opacity = "0";
+        document.body.appendChild(temp);
+        temp.select();
+        let ok = false;
+        try { ok = document.execCommand("copy"); } catch (e) {}
+        temp.remove();
+        if (ok) done(); else showToast(value);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(value).then(done).catch(fallback);
+      } else {
+        fallback();
+      }
+    }
+
+    // =========================================================
+    // 2. INTERACTIVE MINI-TERMINAL
+    // =========================================================
+    const terminalOutput = document.getElementById("terminal-output");
+    const terminalForm = document.getElementById("terminal-form");
+    const terminalInput = document.getElementById("terminal-input");
+
+    function appendTerminal(cmd, html) {
+      const entry = document.createElement("div");
+      entry.innerHTML = `<div class="text-matrixMint">$ <span class="text-white">${escapeHtml(cmd)}</span></div><div class="text-slate-300 pl-3 mt-0.5">${html}</div>`;
+      terminalOutput.appendChild(entry);
+      terminalOutput.scrollTop = terminalOutput.scrollHeight;
+    }
+
+    function runCommand(rawCmd) {
+      const cmd = rawCmd.trim().toLowerCase();
+      if (!cmd) return;
+      if (cmd === "clear") {
+        terminalOutput.innerHTML = `<div class="text-slate-400">Console cleared. Type <span class="text-cyberCyan">'help'</span> for commands.</div>`;
+        return;
+      }
+
+      const responses = {
+        help: `Available commands: <span class="text-cyberCyan">whoami</span>, <span class="text-matrixMint">status</span>, <span class="text-cyberPink">tuit</span>, <span class="text-white">certs</span>, <span class="text-slate-400">clear</span>`,
+        whoami: `Maxmudjon Makkamboyev — AKA <span class="text-cyberCyan font-bold">Mahmudjon Cyber</span> (@mahmudjon_cyber)<br/>Role: <span class="text-matrixMint">Cybersecurity Researcher</span>`,
+        status: `TryHackMe: <span class="text-matrixMint">Top 2% (mahmudjon)</span><br/>HTB Academy: <span class="text-cyberPink">CPTS (In Progress)</span><br/>Target Cert: <span class="text-cyberCyan">OSAI</span><br/>Contact: <a href="https://t.me/mahmudjon_cyber" target="_blank" rel="noopener noreferrer" class="text-cyberCyan underline">t.me/mahmudjon_cyber</a>`,
+        tuit: `<span class="text-matrixMint font-bold">TUIT Cybersecurity Club (2026)</span><br/>Active member at Tashkent University of Information Technologies.`,
+        certs: `Verified Certificates: <span class="text-cyberCyan">7</span> (TryHackMe x2, Cybrary x3, OPSWAT x1, Mohirdev x1)<br/>Training: <span class="text-matrixMint">OffSec PEN-103 (Completed)</span>`
+      };
+
+      if (Object.prototype.hasOwnProperty.call(responses, cmd)) {
+        appendTerminal(cmd, responses[cmd]);
+      } else {
+        appendTerminal(cmd, `<span class="text-cyberPink">Command not found:</span> ${escapeHtml(cmd)}. Try <span class="text-cyberCyan">help</span>.`);
+      }
+    }
+
+    terminalForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      runCommand(terminalInput.value);
+      terminalInput.value = "";
+    });
+
+    // =========================================================
+    // 3. LANGUAGE SWITCHING & RENDERING
+    // =========================================================
+    function setLanguage(lang) {
+      activeLang = lang;
+      document.documentElement.lang = lang;
+      const t = translations[lang];
+
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const key = el.getAttribute("data-i18n");
+        if (t[key]) el.textContent = t[key];
+      });
+      document.getElementById("cert-search").placeholder = t.search_placeholder;
+      document.getElementById("no-results").textContent = t.no_results;
+
+      ["uz", "ru", "en"].forEach((code) => {
+        const btn = document.getElementById(`btn-${code}`);
+        if (code === lang) {
+          btn.className = "px-2.5 py-1 rounded-lg transition-all bg-gradient-to-r from-cyberCyan to-matrixMint text-obsidian font-bold";
+        } else {
+          btn.className = "px-2.5 py-1 rounded-lg transition-all text-slate-400 hover:text-white";
+        }
+      });
+
+      const welcome = document.getElementById("term-welcome");
+      if (welcome) welcome.innerHTML = t.term_welcome;
+
+      renderTimeline();
+      renderSpotlight(activeYear);
+      renderCredentials();
+      if (window.lucide) lucide.createIcons();
+    }
+
+    // =========================================================
+    // 4. INTERACTIVE "MEN HAQIMDA" TIMELINE & STAGE SPOTLIGHT
+    // =========================================================
+    function selectYear(year) {
+      activeYear = year;
+      document.querySelectorAll(".year-tab").forEach((btn) => {
+        btn.classList.toggle("active", btn.dataset.year === year);
+        btn.setAttribute("aria-selected", btn.dataset.year === year);
+      });
+      renderTimeline();
+      renderSpotlight(year);
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function renderTimeline() {
+      const list = document.getElementById("timeline-list");
+      const items = translations[activeLang].timeline;
+
+      list.innerHTML = items.map((item) => {
+        const isActive = item.year === activeYear;
+        return `
+          <article
+            onclick="selectYear('${item.year}')"
+            onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();selectYear('${item.year}');document.querySelector('article[data-year=&quot;${item.year}&quot;]').focus();}"
+            tabindex="0"
+            class="timeline-item cursor-pointer relative rounded-2xl p-5 border transition-all duration-300 ${
+              isActive
+                ? "bg-navyDeep border-cyberCyan/70 shadow-[0_0_24px_rgba(0,240,255,0.16)]"
+                : "bg-navyCard/80 border-white/10 hover:border-cyberCyan/40"
+            }"
+            data-year="${item.year}"
+          >
+            <span class="absolute -left-[33px] top-6 w-3.5 h-3.5 rounded-full border-2 transition-all ${
+              isActive
+                ? "bg-matrixMint border-matrixMint shadow-[0_0_12px_#00ff9d]"
+                : "bg-obsidian border-cyberCyan/60"
+            }"></span>
+            <div class="flex items-center justify-between gap-2 mb-1">
+              <span class="font-mono text-sm font-bold ${isActive ? "text-matrixMint" : "text-cyberCyan"}">${item.year}</span>
+              <span class="font-mono text-[10px] px-2 py-0.5 rounded-full border ${
+                isActive ? "border-matrixMint/50 text-matrixMint bg-matrixMint/10" : "border-white/15 text-slate-400"
+              }">${item.status}</span>
+            </div>
+            <h3 class="font-display font-bold text-lg text-white">${item.title}</h3>
+            <p class="text-slate-400 text-sm mt-1">${item.shortDesc}</p>
+          </article>
+        `;
+      }).join("");
+    }
+
+    function renderSpotlight(year) {
+      const t = translations[activeLang];
+      const item = t.timeline.find((x) => x.year === year) || t.timeline[t.timeline.length - 1];
+      const panel = document.getElementById("stage-spotlight");
+
+      panel.classList.remove("spotlight-animate");
+      void panel.offsetWidth;
+      panel.classList.add("spotlight-animate");
+
+      panel.innerHTML = `
+        <div class="flex items-center justify-between gap-2">
+          <span class="font-mono text-xs text-cyberCyan tracking-widest">${t.spotlight_label}</span>
+          <span class="font-mono text-xs px-2.5 py-1 rounded-full border border-matrixMint/40 bg-matrixMint/10 text-matrixMint">${item.status}</span>
+        </div>
+        <div>
+          <div class="font-mono font-bold text-4xl text-transparent bg-clip-text bg-gradient-to-r from-cyberCyan via-white to-matrixMint">${item.year}</div>
+          <h3 class="font-display font-bold text-2xl text-white mt-1">${item.title}</h3>
+        </div>
+        <p class="text-slate-300 text-sm sm:text-base leading-relaxed">${item.fullDesc}</p>
+        <div class="p-3.5 rounded-xl bg-obsidian/70 border border-white/10 flex items-center justify-between font-mono text-xs">
+          <span class="text-slate-400">${t.focus_label}:</span>
+          <span class="text-cyberPink font-semibold">${item.focus}</span>
+        </div>
+        <div class="flex flex-wrap gap-2 pt-1">
+          ${item.tags.map((tag) => `<span class="font-mono text-[11px] px-2.5 py-1 rounded-lg bg-navyDeep border border-cyberCyan/25 text-cyberCyan">${tag}</span>`).join("")}
+        </div>
+      `;
+    }
+
+    // =========================================================
+    // 5. CERTIFICATES RENDERING, FILTERING & LIVE SEARCH
+    // =========================================================
+    function renderCredentials() {
+      const grid = document.getElementById("cards-grid");
+      const noResults = document.getElementById("no-results");
+      const t = translations[activeLang];
+      const q = searchQuery.trim().toLowerCase();
+
+      const filtered = credentials.filter((item) => {
+        const matchesGroup = activeFilter === "all" || item.group === activeFilter;
+        const matchesSearch =
+          !q ||
+          item.title.toLowerCase().includes(q) ||
+          item.issuer.toLowerCase().includes(q) ||
+          (item.id && item.id.toLowerCase().includes(q));
+        return matchesGroup && matchesSearch;
+      });
+
+      if (filtered.length === 0) {
+        grid.innerHTML = "";
+        noResults.classList.remove("hidden");
+        return;
+      }
+
+      noResults.classList.add("hidden");
+      grid.innerHTML = filtered.map((item) => {
+        const isTraining = item.group === "training";
+        return `
+          <article class="cyber-card rounded-2xl p-6 flex flex-col justify-between gap-4">
+            <div class="space-y-2">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-mono text-[11px] uppercase tracking-wider font-bold ${isTraining ? "text-matrixMint" : "text-cyberCyan"}">${item.issuer}</span>
+                <span class="font-mono text-[11px] text-slate-400">${item.date}</span>
+              </div>
+              <h3 class="font-display font-bold text-lg text-white leading-snug">${item.title}</h3>
+            </div>
+            ${
+              item.id
+                ? `<div class="space-y-3">
+                     <div class="font-mono text-xs text-slate-200 bg-obsidian/80 border border-white/10 rounded-xl px-3 py-2.5 break-all">${item.id}</div>
+                     <button type="button" onclick="copyText('${item.id}')" class="inline-flex items-center gap-1.5 font-mono text-xs font-bold px-3.5 py-2 rounded-lg border border-cyberCyan/35 bg-cyberCyan/10 text-cyberCyan hover:bg-cyberCyan/20 transition-colors">
+                       <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                       <span>${t.btn_copy}</span>
+                     </button>
+                   </div>`
+                : `<div class="font-mono text-xs text-matrixMint bg-matrixMint/10 border border-matrixMint/30 rounded-xl px-3 py-2.5">${t.training_note}</div>`
+            }
+          </article>
+        `;
+      }).join("");
+
+      if (window.lucide) lucide.createIcons();
+    }
+
+    document.getElementById("cert-search").addEventListener("input", (e) => {
+      searchQuery = e.target.value;
+      renderCredentials();
+    });
+
+    document.querySelectorAll(".filter-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        activeFilter = btn.dataset.filter;
+        document.querySelectorAll(".filter-btn").forEach((b) => {
+          const isCurrent = b === btn;
+          b.classList.toggle("bg-cyberCyan", isCurrent);
+          b.classList.toggle("text-obsidian", isCurrent);
+          b.classList.toggle("font-bold", isCurrent);
+          b.classList.toggle("border-cyberCyan", isCurrent);
+          b.classList.toggle("bg-navyCard", !isCurrent);
+          b.classList.toggle("text-slate-300", !isCurrent);
+          b.classList.toggle("border-white/15", !isCurrent);
+        });
+        renderCredentials();
+      });
+    });
+
+    // =========================================================
+    // 6. MOBILE MENU, SCROLL PROGRESS, REVEAL & TIMELINE FILL
+    // =========================================================
+    const mobileMenuBtn = document.getElementById("mobile-menu-btn");
+    const mobileMenu = document.getElementById("mobile-menu");
+    mobileMenuBtn.addEventListener("click", () => {
+      const hidden = mobileMenu.classList.toggle("hidden");
+      mobileMenuBtn.setAttribute("aria-expanded", !hidden);
+    });
+    mobileMenu.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        mobileMenu.classList.add("hidden");
+        mobileMenuBtn.setAttribute("aria-expanded", "false");
+      });
+    });
+
+    function updateScroll() {
+      const scrollTop = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = docHeight > 0 ? Math.min(100, (scrollTop / docHeight) * 100) : 0;
+      document.getElementById("scroll-progress").style.width = progress + "%";
+
+      const container = document.getElementById("timeline-container");
+      const fill = document.getElementById("timeline-fill");
+      if (container && fill) {
+        const rect = container.getBoundingClientRect();
+        const winH = window.innerHeight;
+        const pct = Math.max(0, Math.min(100, ((winH * 0.65 - rect.top) / rect.height) * 100));
+        fill.style.height = pct + "%";
+      }
+    }
+    window.addEventListener("scroll", updateScroll, { passive: true });
+    window.addEventListener("resize", updateScroll);
+
+    const revealObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) entry.target.classList.add("visible");
+        });
+      },
+      { threshold: 0 }
+    );
+    document.querySelectorAll(".reveal").forEach((el) => revealObserver.observe(el));
+
+    // =========================================================
+    // 7. SUBTLE CYBER PARTICLE CANVAS BACKGROUND
+    // =========================================================
+    (function initCanvas() {
+      const canvas = document.getElementById("cyber-canvas");
+      const ctx = canvas.getContext("2d");
+      let width = 0;
+      let height = 0;
+      let particles = [];
+
+      let lastWidth = 0;
+
+      function resize() {
+        // Mobile address bar changes only the height: keep the particles
+        if (window.innerWidth === lastWidth) {
+          height = canvas.height = window.innerHeight;
+          return;
+        }
+        lastWidth = window.innerWidth;
+        width = canvas.width = window.innerWidth;
+        height = canvas.height = window.innerHeight;
+        const count = Math.min(48, Math.floor((width * height) / 28000));
+        particles = Array.from({ length: count }, () => ({
+          x: Math.random() * width,
+          y: Math.random() * height,
+          vx: (Math.random() - 0.5) * 0.35,
+          vy: (Math.random() - 0.5) * 0.35,
+          r: Math.random() * 1.6 + 0.8,
+        }));
+      }
+
+      function draw() {
+        ctx.clearRect(0, 0, width, height);
+        for (let i = 0; i < particles.length; i++) {
+          const p = particles[i];
+          p.x += p.vx;
+          p.y += p.vy;
+          if (p.x < 0 || p.x > width) p.vx *= -1;
+          if (p.y < 0 || p.y > height) p.vy *= -1;
+
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+          ctx.fillStyle = "rgba(0, 240, 255, 0.35)";
+          ctx.fill();
+
+          for (let j = i + 1; j < particles.length; j++) {
+            const p2 = particles[j];
+            const dist = Math.hypot(p.x - p2.x, p.y - p2.y);
+            if (dist < 130) {
+              ctx.beginPath();
+              ctx.moveTo(p.x, p.y);
+              ctx.lineTo(p2.x, p2.y);
+              ctx.strokeStyle = `rgba(0, 240, 255, ${0.12 * (1 - dist / 130)})`;
+              ctx.lineWidth = 0.7;
+              ctx.stroke();
+            }
+          }
+        }
+        if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) requestAnimationFrame(draw);
+      }
+
+      window.addEventListener("resize", () => {
+        resize();
+        if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) draw();
+      });
+      resize();
+      draw();
+    })();
+
+    // Initial boot
+    window.addEventListener("DOMContentLoaded", () => {
+      setLanguage("uz");
+      selectYear(activeYear);
+      updateScroll();
+    });
+  </script>
+</body>
+</html>
